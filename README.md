@@ -108,3 +108,6 @@ dotnet ef migrations remove
 ```bash
 dotnet ef migrations list
 ```
+
+
+<img width="1421" height="816" alt="desenvolvedor backend" src="https://github.com/user-attachments/assets/b6af7604-6a45-4b49-ae6c-70e936b26fd7" />
